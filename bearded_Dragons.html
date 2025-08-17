@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bearded Dragon Central - Complete Care Guide & Essential Supplies</title>
+    <meta name="description" content="Your complete guide to bearded dragon care, habitat setup, feeding, and health. Find the best UVB lights, terrariums, and supplies for your bearded dragon.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        header {
+            background: linear-gradient(45deg, #d4762b, #f4a261);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-20px, -20px); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        nav {
+            background: #2c3e50;
+            padding: 1rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        nav a:hover {
+            background: #f4a261;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(244, 162, 97, 0.1), rgba(212, 118, 43, 0.1));
+            border-radius: 15px;
+            border: 2px solid #f4a261;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            color: #d4762b;
+            margin-bottom: 1rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #f4a261;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .section h2 {
+            color: #d4762b;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #f4a261;
+            padding-bottom: 0.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .care-card {
+            background: linear-gradient(135deg, #fff8f0, #fff);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 2px solid #f4a261;
+            transition: all 0.3s ease;
+        }
+
+        .care-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(244, 162, 97, 0.3);
+        }
+
+        .care-card h3 {
+            color: #d4762b;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .affiliate-box {
+            background: linear-gradient(135deg, #e8f4f8, #f0f8ff);
+            border: 2px solid #4a90e2;
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(74, 144, 226, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .affiliate-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(74, 144, 226, 0.3);
+        }
+
+        .affiliate-box::before {
+            content: "💰 Affiliate Link";
+            position: absolute;
+            top: -10px;
+            right: 15px;
+            background: #4a90e2;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .affiliate-box h3 {
+            color: #4a90e2;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border: 2px solid #28a745;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card::before {
+            content: "🛒 Recommended";
+            position: absolute;
+            top: -8px;
+            left: 15px;
+            background: #28a745;
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(40, 167, 69, 0.3);
+        }
+
+        .product-card h4 {
+            color: #28a745;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #4a90e2, #357abd);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(74, 144, 226, 0.4);
+            background: linear-gradient(45deg, #357abd, #2c5f8a);
+        }
+
+        .cta-button.green {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+        }
+
+        .cta-button.green:hover {
+            background: linear-gradient(45deg, #20c997, #17a2b8);
+            box-shadow: 0 8px 25px rgba(40, 167, 69, 0.4);
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 5px solid #ff9800;
+        }
+
+        .warning-box h4 {
+            color: #856404;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+            border: 2px solid #28a745;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 5px solid #20c997;
+        }
+
+        .tip-box h4 {
+            color: #155724;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .complete-setup {
+            background: linear-gradient(135deg, #fff8e1, #fffde7);
+            border: 3px solid #ff9800;
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(255, 152, 0, 0.2);
+        }
+
+        .complete-setup::before {
+            content: "🎁 COMPLETE SETUP";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff9800;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .complete-setup h3 {
+            color: #f57c00;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .affiliate-disclosure {
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .affiliate-disclosure h4 {
+            color: #f4a261;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            main {
+                padding: 1rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🦎 Bearded Dragon Central</h1>
+            <p class="subtitle">Your Complete Guide to Happy, Healthy Bearded Dragons</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#care-guide">Care Guide</a></li>
+                <li><a href="#habitat">Habitat Setup</a></li>
+                <li><a href="#feeding">Feeding</a></li>
+                <li><a href="#health">Health & Wellness</a></li>
+                <li><a href="#supplies">Essential Supplies</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="hero">
+                <h2>Welcome to the Ultimate Bearded Dragon Resource</h2>
+                <p>Everything you need to know about caring for your scaly friend, from habitat setup to nutrition and health. Plus, discover the best products and supplies to keep your bearded dragon thriving!</p>
+                <p style="margin-top: 1rem; font-size: 1rem; opacity: 0.8;"><strong>💡 Full Transparency:</strong> As Amazon Associates, we earn from qualifying purchases. This helps us keep providing free, helpful content!</p>
+            </div>
+
+            <section id="care-guide" class="section">
+                <h2>🏠 Complete Care Guide</h2>
+                <p>Bearded dragons make wonderful pets when provided with proper care. These gentle reptiles require specific environmental conditions, proper nutrition, and regular health monitoring to thrive in captivity.</p>
+                
+                <div class="grid">
+                    <div class="care-card">
+                        <h3>🌡️ Temperature Requirements</h3>
+                        <p><strong>Basking Spot:</strong> 100-110°F (38-43°C)<br>
+                        <strong>Cool Side:</strong> 80-85°F (27-29°C)<br>
+                        <strong>Night Time:</strong> 70-75°F (21-24°C)</p>
+                    </div>
+                    
+                    <div class="care-card">
+                        <h3>💡 Lighting Needs</h3>
+                        <p><strong>UVB:</strong> 10-12% UVB tube light<br>
+                        <strong>Basking:</strong> Halogen or heat bulb<br>
+                        <strong>Schedule:</strong> 12-14 hours daily</p>
+                    </div>
+                    
+                    <div class="care-card">
+                        <h3>🏞️ Habitat Size</h3>
+                        <p><strong>Adult:</strong> Minimum 50-75 gallons<br>
+                        <strong>Juvenile:</strong> 40 gallons minimum<br>
+                        <strong>Dimensions:</strong> 36"x18"x18" or larger</p>
+                    </div>
+                    
+                    <div class="care-card">
+                        <h3>💧 Humidity & Substrate</h3>
+                        <p><strong>Humidity:</strong> 30-40%<br>
+                        <strong>Substrate:</strong> Reptile carpet or tile<br>
+                        <strong>Monitor:</strong> Digital hygrometer</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="habitat" class="section">
+                <h2>🏡 Essential Habitat Setup</h2>
+                <p>Creating the perfect environment is crucial for your bearded dragon's wellbeing. Let's start with the most critical components and show you exactly what you need!</p>
+
+                <div class="affiliate-box">
+                    <h3>🌟 Perfect Starter Vivarium</h3>
+                    <p>This front-opening vivarium makes maintenance a breeze and provides excellent ventilation. The 50-gallon capacity is perfect for adult bearded dragons, and the glass sliding doors offer easy access without disturbing your pet.</p>
+                    <p><strong>Why We Love It:</strong> Front opening design, excellent ventilation, easy cleaning, and perfect size!</p>
+                    <a href="https://amzn.to/3JiHi5Z" class="cta-button" target="_blank" rel="nofollow">View Vivarium on Amazon →</a>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">⭐ 36"x18"x18" - Perfect for adult bearded dragons</p>
+                </div>
+
+                <h3>Lighting: The Foundation of Health</h3>
+                <p>Proper lighting is absolutely non-negotiable for bearded dragons. You need both UVB for vitamin D3 synthesis and basking heat for thermoregulation.</p>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <h4>💡 Complete UVB Kit</h4>
+                        <p>This high-quality T5 UVB kit provides the essential 10% UVB output your bearded dragon needs. The 31.5cm length is perfect for smaller setups, and the fixture is easy to mount.</p>
+                        <a href="https://amzn.to/47x2P4T" class="cta-button green" target="_blank" rel="nofollow">Get UVB Kit →</a>
+                    </div>
+                    
+                    <div class="product-card">
+                        <h4>🔥 Premium Basking Bulb</h4>
+                        <p>This 100W basking bulb provides the perfect heat gradient and UVA light. The Lucky Herp brand is trusted by reptile keepers worldwide for consistent performance.</p>
+                        <a href="https://amzn.to/4mSzFC1" class="cta-button green" target="_blank" rel="nofollow">Get Basking Bulb →</a>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Pro Setup Tip</h4>
+                    <p>Position your UVB light about 6-8 inches from the basking spot and replace it every 6-12 months, even if it still produces visible light!</p>
+                </div>
+
+                <h3>Temperature Control & Substrate</h3>
+                <p>Maintaining proper temperatures and choosing the right substrate are crucial for your dragon's health and comfort.</p>
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <h4>🌡️ Under Tank Heat Mat</h4>
+                        <p>This 16W heat mat provides gentle belly heat and helps maintain nighttime temperatures. Perfect for creating a temperature gradient in your vivarium.</p>
+                        <a href="https://amzn.to/4195iyL" class="cta-button green" target="_blank" rel="nofollow">Get Heat Mat →</a>
+                    </div>
+                    
+                    <div class="product-card">
+                        <h4>🏞️ Natural Reptile Carpet</h4>
+                        <p>These coconut fiber carpets are perfect for bearded dragons - safe, easy to clean, and natural looking. The 2-pack lets you rotate while cleaning.</p>
+                        <a href="https://amzn.to/3HG3HJY" class="cta-button green" target="_blank" rel="nofollow">Get Carpet Set →</a>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Substrate Safety</h4>
+                    <p>Never use loose substrates like sand or wood chips for juveniles - they can cause deadly impaction if ingested!</p>
+                </div>
+            </section>
+
+            <section id="feeding" class="section">
+                <h2>🥬 Feeding Your Bearded Dragon</h2>
+                <p>Proper nutrition changes dramatically as your bearded dragon grows. Here's everything you need to know about feeding at different life stages.</p>
+
+                <div class="grid">
+                    <div class="care-card">
+                        <h3>🦗 Juvenile Diet (0-12 months)</h3>
+                        <p><strong>Insects:</strong> 80% of diet<br>
+                        <strong>Vegetables:</strong> 20% of diet<br>
+                        <strong>Feeding:</strong> 2-3 times daily<br>
+                        <strong>Amount:</strong> As many insects as they can eat in 10-15 minutes</p>
+                    </div>
+                    
+                    <div class="care-card">
+                        <h3>🐉 Adult Diet (12+ months)</h3>
+                        <p><strong>Insects:</strong> 20% of diet<br>
+                        <strong>Vegetables:</strong> 80% of diet<br>
+                        <strong>Feeding:</strong> Once daily<br>
+                        <strong>Amount:</strong> Salad bowl sized portion of vegetables</p>
+                    </div>
+                </div>
+
+                <h3>Best Food Options</h3>
+                <p><strong>Staple Insects:</strong> Dubia roaches, crickets, black soldier fly larvae</p>
+                <p><strong>Treat Insects:</strong> Mealworms, waxworms, hornworms (sparingly)</p>
+                <p><strong>Staple Vegetables:</strong> Collard greens, mustard greens, squash, bell peppers</p>
+                <p><strong>Treat Vegetables:</strong> Carrots, sweet potato, berries (occasionally)</p>
+
+                <div class="tip-box">
+                    <h4>🥗 Feeding Tip</h4>
+                    <p>Always dust insects with calcium powder and provide a varied diet. Gut-load insects 24 hours before feeding for maximum nutrition!</p>
+                </div>
+            </section>
+
+            <section id="health" class="section">
+                <h2>🏥 Health & Wellness</h2>
+                <p>Regular health monitoring and preventive care will help ensure your bearded dragon lives a long, healthy life of 10-15 years!</p>
+
+                <h3>Signs of a Healthy Bearded Dragon</h3>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>Alert and active during the day</li>
+                    <li>Good appetite and regular bowel movements</li>
+                    <li>Clear, bright eyes with no discharge</li>
+                    <li>Smooth, intact skin that sheds properly</li>
+                    <li>Active basking behavior and normal color changes</li>
+                </ul>
+
+                <h3>Common Health Issues to Watch For</h3>
+                <p><strong>Metabolic Bone Disease:</strong> Caused by insufficient UVB or calcium - preventable with proper lighting!</p>
+                <p><strong>Impaction:</strong> Blockage from inappropriate substrate or oversized food items</p>
+                <p><strong>Respiratory Infections:</strong> Often due to improper temperatures or poor ventilation</p>
+                <p><strong>Parasites:</strong> Internal or external parasites requiring veterinary treatment</p>
+
+                <div class="warning-box">
+                    <h4>🚨 When to See a Vet Immediately</h4>
+                    <p>Lethargy lasting more than 2 days, complete loss of appetite, difficulty breathing, unusual discharge, paralysis, or seizures warrant emergency veterinary care.</p>
+                </div>
+            </section>
+
+            <section id="supplies" class="section">
+                <h2>🛍️ Complete Shopping List</h2>
+                <p>Ready to set up the perfect habitat? Here's everything you need, with our top recommendations for each category!</p>
+
+                <div class="complete-setup">
+                    <h3>🎁 Everything You Need for the Perfect Setup</h3>
+                    <p>We've carefully selected these products based on years of experience and thousands of happy bearded dragon owners. Each item serves a specific purpose in creating the ideal environment.</p>
+                </div>
+
+                <div class="affiliate-box">
+                    <h3>🏠 The Foundation: Premium Vivarium</h3>
+                    <p>Start with this professional-grade front-opening vivarium. The Phailozoo 50-gallon tank offers everything you need: proper ventilation, easy access, and the perfect size for an adult bearded dragon.</p>
+                    <p><strong>Perfect Dimensions:</strong> 36"x18"x18" with front sliding glass doors and top screen ventilation</p>
+                    <a href="https://amzn.to/3JiHi5Z" class="cta-button" target="_blank" rel="nofollow">Get Your Vivarium →</a>
+                </div>
+
+                <div class="affiliate-box">
+                    <h3>💡 Essential Lighting Combo</h3>
+                    <p>Lighting is the most critical aspect - get it right from day one! This UVB kit provides the essential UV radiation, while the basking bulb creates the perfect thermal gradient.</p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+                        <a href="https://amzn.to/47x2P4T" class="cta-button" target="_blank" rel="nofollow">UVB Light Kit →</a>
+                        <a href="https://amzn.to/4mSzFC1" class="cta-button" target="_blank" rel="nofollow">Basking Bulb →</a>
+                    </div>
+                </div>
+
+                <div class="affiliate-box">
+                    <h3>🏞️ Comfort & Safety Essentials</h3>
+                    <p>Complete your setup with these comfort items that make all the difference. The heat mat provides gentle overnight warmth, while the natural carpet is safe and easy to maintain.</p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+                        <a href="https://amzn.to/4195iyL" class="cta-button" target="_blank" rel="nofollow">Heat Mat →</a>
+                        <a href="https://amzn.to/3HG3HJY" class="cta-button" target="_blank" rel="nofollow">Carpet Set →</a>
+                    </div>
+                </div>
+
+                <div class="affiliate-box">
+                    <h3>🌳 Natural Enrichment</h3>
+                    <p>This beautiful wooden bridge and cave combo provides essential climbing opportunities and hiding spots. Bearded dragons love to climb and explore, making this the perfect enrichment piece!</p>
+                    <p><strong>Extra Large Size:</strong> 20" x 11.8" - perfect for adult dragons to fully utilize</p>
+                    <a href="https://amzn.to/417o0qy" class="cta-button" target="_blank" rel="nofollow">Get Wood Bridge & Cave →</a>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💰 Smart Shopping Tips</h4>
+                    <p>Start with the essentials (vivarium, lighting, heating) and add enrichment items over time. Your bearded dragon will appreciate the gradual improvements to their habitat!</p>
+                </div>
+
+                <h3>Additional Items You'll Need</h3>
+                <p>Don't forget these important accessories (available at most pet stores):</p>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>Digital thermometers for monitoring temperatures</li>
+                    <li>Water dish (shallow and easy to clean)</li>
+                    <li>Food dishes for insects and vegetables</li>
+                    <li>Calcium powder and multivitamin supplements</li>
+                    <li>Spray bottle for misting during shedding</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <h3>🦎 Bearded Dragon Central</h3>
+                <p>Your trusted source for bearded dragon care information and quality supplies.</p>
+                
+                <div class="affiliate-disclosure">
+                    <h4>🤝 Our Promise to You</h4>
+                    <p><strong>Full Transparency:</strong> We are proud Amazon Associates and earn a small commission when you purchase through our links. This doesn't cost you anything extra, but it helps us maintain this free resource and continue providing helpful content about bearded dragon care.</p>
+                    <p style="margin-top: 1rem;"><strong>Why We Recommend These Products:</strong> Every product we feature has been carefully selected based on quality, customer reviews, and our experience in the reptile community. We only recommend items we would use for our own bearded dragons!</p>
+                    <p style="margin-top: 1rem;"><strong>Medical Disclaimer:</strong> The information provided is for educational purposes only and should not replace professional veterinary advice. Always consult with a qualified reptile veterinarian for health concerns.</p>
+                </div>
+                
+                <p style="margin-top: 1rem; opacity: 0.8;">&copy; 2025 Bearded Dragon Central. Helping dragons thrive since 2025. 🦎❤️</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add hover effects and animations
+        document.querySelectorAll('.section').forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Track affiliate link clicks (for your analytics)
+        document.querySelectorAll('a[href*="amzn.to"]').forEach(link => {
+            link.addEventListener('click', function() {
+                console.log('Affiliate link clicked:', this.href);
+                // You can add Google Analytics or other tracking here
+            });
+        });
+
+        // Add subtle animations to product cards
+        document.querySelectorAll('.product-card, .affiliate-box').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Highlight affiliate nature with gentle pulsing effect
+        setInterval(() => {
+            document.querySelectorAll('.affiliate-box::before, .product-card::before').forEach(element => {
+                element.style.animation = 'pulse 2s ease-in-out';
+            });
+        }, 5000);
+    </script>
+
+    <style>
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</body>
+</html>
